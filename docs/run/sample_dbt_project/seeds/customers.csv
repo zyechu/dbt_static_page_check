@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "dbt"."main_raw"."customers" ("customer_id" integer,"customer_name" text,"city" text,"country" text)
+  ;
+    -- dbt seed --
+    
+          COPY "dbt"."main_raw"."customers" FROM 'C:\Users\matt9\Documents\repos\dbt_static_page_check\sample_dbt_project\seeds\customers.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  
